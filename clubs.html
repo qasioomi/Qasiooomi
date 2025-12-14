@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clubs</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    background: #0055a5;
+    padding: 10px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+.container {
+    padding: 20px;
+}
+
+form {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #0055a5;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background: #003366;
+}
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>School Clubs</h1>
+</header>
+
+<nav>
+<ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="clubs.html">Clubs</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+    <h2>Join a Club</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text">
+
+        <label>Choose Club:</label>
+        <select>
+            <option>Science Club</option>
+            <option>Art Club</option>
+            <option>Sports Club</option>
+        </select>
+
+        <label>Membership Type:</label><br>
+        <input type="radio" name="type"> Regular<br>
+        <input type="radio" name="type"> Leader<br><br>
+
+        <label>Your Interests:</label><br>
+        <input type="checkbox"> Reading<br>
+        <input type="checkbox"> Drawing<br>
+        <input type="checkbox"> Technology<br><br>
+
+        <label>Why do you want to join?</label>
+        <textarea></textarea>
+
+        <button type="submit">Join</button>
+        <button type="reset">Reset</button>
+    </form>
+
+</div>
+
+</body>
+</html>

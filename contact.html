@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+                    body {
+                font-family: Arial, sans-serif;
+                background: #f4f4f4;
+                margin: 0;
+                padding: 0;
+            }
+
+            header {
+                background: #003366;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+
+            nav ul {
+                list-style: none;
+                background: #0055a5;
+                padding: 10px;
+                margin: 0;
+                display: flex;
+                justify-content: center;
+            }
+
+            nav ul li {
+                margin: 0 15px;
+            }
+
+            nav ul li a {
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+            nav ul li a:hover {
+                color: gold;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            form {
+                background: white;
+                padding: 15px;
+                border-radius: 8px;
+            }
+            input, select, textarea {
+                width: 100%;
+                padding: 8px;
+                margin: 8px 0;
+            }
+            button {
+                padding: 10px 15px;
+                border: none;
+                background: #0055a5;
+                color: white;
+                cursor: pointer;
+            }
+            button:hover {
+                background: #003366;
+            }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<nav>
+<ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="clubs.html">Clubs</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+    <h2>Send a Message</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Message Type:</label><br>
+        <input type="radio" name="msg"> Inquiry<br>
+        <input type="radio" name="msg"> Feedback<br><br>
+
+        <label>Your Message:</label>
+        <textarea></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+
+</div>
+
+</body>
+</html>
